@@ -1,0 +1,94 @@
+
+/* Fondo de la página */
+body {
+    background-color: #0f0f0f;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+}
+
+/* Encabezados */
+h2 {
+    color: #a6f0c6; /* verde menta */
+    margin-top: 30px;
+    font-weight: 600;
+}
+
+/* Listas sin viñetas */
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+li {
+    margin-bottom: 10px;
+    display: none;
+}
+
+/* Párrafos dentro de li */
+li p {
+    margin: 5px 0;
+}
+
+/* Contenedores de botones estilo glass */
+div {
+    margin-bottom: 25px;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Botones glassmorphism */
+button {
+
+
+
+
+    background-color: #3EB489;
+    color: #ffffff;
+    border: 1px solid rgba(61, 220, 151, 0.5);
+    padding: 12px 24px;
+    margin: 5px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1rem;
+
+}
+
+/* Hover animado */
+button:hover {
+    background: rgba(61, 220, 151, 0.5);
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 8px 25px rgba(61, 220, 151, 0.5);
+}
+
+/* Botones activos */
+button:active {
+    transform: translateY(0px) scale(0.98);
+    box-shadow: 0 4px 12px rgba(61, 220, 151, 0.3);
+}
+
+/* Inputs   */
+
+ input[type="text"] {
+    width: 95%;
+    height: 80px;
+    border-radius: 20px; /* borde redondeado */
+    border: 3px solid #98ff98; /* borde verde menta */
+    color: #5E5858; /* texto verde menta */
+    font-weight: bold; /* texto en negrita */
+    font-size: 18px; /* tamaño de texto grande, opcional */
+    padding: 0 15px; /* algo de espacio interno */
+    outline: none; /* quita el borde al hacer focus */
+    box-sizing: border-box;
+    text-align: center; /* opcional: texto centrado dentro del input */
+  }
+
+  input[type="text"]::placeholder {
+    color: #98ff98; /* placeholder también verde menta */
+    opacity: 0.7;
+  }
